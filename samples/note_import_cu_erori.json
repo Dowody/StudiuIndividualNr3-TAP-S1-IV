@@ -1,0 +1,94 @@
+{
+  "evaluari": [
+    {
+      "nume": "Racu",
+      "prenume": "Petru",
+      "grupa": "P-2312",
+      "cod_competenta": "2.1",
+      "nota": 8,
+      "data": "2026-10-07",
+      "evaluator": "Guzun Natalia"
+    },
+    {
+      "nume": "Racu",
+      "prenume": "Petru",
+      "grupa": "P-2312",
+      "cod_competenta": "4.1",
+      "nota": 9,
+      "data": "2026-11-02",
+      "evaluator": "Guzun Natalia"
+    },
+    {
+      "nume": "Racu",
+      "prenume": "Petru",
+      "grupa": "P-2312",
+      "cod_competenta": "4.1",
+      "nota": 9,
+      "data": "2026-11-02",
+      "evaluator": "Guzun Natalia"
+    },
+    {
+      "nume": "Negru",
+      "prenume": "Tatiana",
+      "grupa": "P-2411",
+      "cod_competenta": "9.9",
+      "nota": 7,
+      "data": "2026-10-12",
+      "evaluator": "Ceban Svetlana"
+    },
+    {
+      "nume": "Negru",
+      "prenume": "Tatiana",
+      "grupa": "P-2411",
+      "cod_competenta": "1.1",
+      "nota": 12,
+      "data": "2026-10-12",
+      "evaluator": "Ceban Svetlana"
+    },
+    {
+      "nume": "Negru",
+      "prenume": "Tatiana",
+      "grupa": "P-2411",
+      "cod_competenta": "1.2",
+      "nota": "opt",
+      "data": "2026-10-14",
+      "evaluator": "Ceban Svetlana"
+    },
+    {
+      "nume": "Negru",
+      "prenume": "Tatiana",
+      "grupa": "P-2411",
+      "cod_competenta": "3.1",
+      "nota": 8,
+      "data": "14.10.2026",
+      "evaluator": "Țurcanu Vasile"
+    },
+    {
+      "nume": "Negru",
+      "prenume": "Tatiana",
+      "grupa": "P-2411",
+      "cod_competenta": "3.2",
+      "nota": 8,
+      "data": "2027-03-01",
+      "evaluator": "Țurcanu Vasile"
+    },
+    {
+      "nume": "Negru",
+      "prenume": "Tatiana",
+      "grupa": "P-2411",
+      "cod_competenta": "5.1",
+      "nota": 6,
+      "data": "2026-10-20",
+      "evaluator": ""
+    },
+    {
+      "nume": "",
+      "prenume": "Tatiana",
+      "grupa": "P-2411",
+      "cod_competenta": "5.2",
+      "nota": 6,
+      "data": "2026-10-20",
+      "evaluator": "Țurcanu Vasile"
+    }
+  ]
+}

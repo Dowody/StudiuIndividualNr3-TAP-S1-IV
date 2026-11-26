@@ -1,0 +1,274 @@
+{
+  "evaluari": [
+    {
+      "nume": "Vrabie",
+      "prenume": "Alexandru",
+      "grupa": "P-2311",
+      "cod_competenta": "1.1",
+      "nota": 6,
+      "data": "2026-09-15",
+      "evaluator": "Ceban Svetlana"
+    },
+    {
+      "nume": "Vrabie",
+      "prenume": "Alexandru",
+      "grupa": "P-2311",
+      "cod_competenta": "1.1",
+      "nota": 9,
+      "data": "2026-11-20",
+      "evaluator": "Ceban Svetlana"
+    },
+    {
+      "nume": "Vrabie",
+      "prenume": "Alexandru",
+      "grupa": "P-2311",
+      "cod_competenta": "3.4",
+      "nota": 8,
+      "data": "2026-10-06",
+      "evaluator": "Țurcanu Vasile"
+    },
+    {
+      "nume": "Vrabie",
+      "prenume": "Alexandru",
+      "grupa": "P-2311",
+      "cod_competenta": "4.1",
+      "nota": 7,
+      "data": "2026-10-27",
+      "evaluator": "Guzun Natalia"
+    },
+    {
+      "nume": "Chiriac",
+      "prenume": "Mădălina",
+      "grupa": "P-2311",
+      "cod_competenta": "2.1",
+      "nota": 9,
+      "data": "2026-09-23",
+      "evaluator": "Guzun Natalia"
+    },
+    {
+      "nume": "Chiriac",
+      "prenume": "Mădălina",
+      "grupa": "P-2311",
+      "cod_competenta": "2.5",
+      "nota": 8,
+      "data": "2026-10-14",
+      "evaluator": "Guzun Natalia"
+    },
+    {
+      "nume": "Chiriac",
+      "prenume": "Mădălina",
+      "grupa": "P-2311",
+      "cod_competenta": "3.1",
+      "nota": 9,
+      "data": "2026-11-04",
+      "evaluator": "Țurcanu Vasile"
+    },
+    {
+      "nume": "Chiriac",
+      "prenume": "Mădălina",
+      "grupa": "P-2311",
+      "cod_competenta": "3.1",
+      "nota": 10,
+      "data": "2026-11-18",
+      "evaluator": "Țurcanu Vasile"
+    },
+    {
+      "nume": "Botezatu",
+      "prenume": "Ion",
+      "grupa": "P-2312",
+      "cod_competenta": "5.1",
+      "nota": 5,
+      "data": "2026-09-18",
+      "evaluator": "Țurcanu Vasile"
+    },
+    {
+      "nume": "Botezatu",
+      "prenume": "Ion",
+      "grupa": "P-2312",
+      "cod_competenta": "5.1",
+      "nota": 7,
+      "data": "2026-11-13",
+      "evaluator": "Țurcanu Vasile"
+    },
+    {
+      "nume": "Botezatu",
+      "prenume": "Ion",
+      "grupa": "P-2312",
+      "cod_competenta": "1.3",
+      "nota": 6,
+      "data": "2026-10-09",
+      "evaluator": "Ceban Svetlana"
+    },
+    {
+      "nume": "Botezatu",
+      "prenume": "Ion",
+      "grupa": "P-2312",
+      "cod_competenta": "4.4",
+      "nota": 8,
+      "data": "2026-10-30",
+      "evaluator": "Guzun Natalia"
+    },
+    {
+      "nume": "Cazac",
+      "prenume": "Liliana",
+      "grupa": "P-2312",
+      "cod_competenta": "2.6",
+      "nota": 9,
+      "data": "2026-09-30",
+      "evaluator": "Guzun Natalia"
+    },
+    {
+      "nume": "Cazac",
+      "prenume": "Liliana",
+      "grupa": "P-2312",
+      "cod_competenta": "2.2",
+      "nota": 8,
+      "data": "2026-10-16",
+      "evaluator": "Guzun Natalia"
+    },
+    {
+      "nume": "Cazac",
+      "prenume": "Liliana",
+      "grupa": "P-2312",
+      "cod_competenta": "4.3",
+      "nota": 9,
+      "data": "2026-11-06",
+      "evaluator": "Ceban Svetlana"
+    },
+    {
+      "nume": "Guțu",
+      "prenume": "Eugen",
+      "grupa": "P-2411",
+      "cod_competenta": "3.4",
+      "nota": 10,
+      "data": "2026-10-01",
+      "evaluator": "Țurcanu Vasile"
+    },
+    {
+      "nume": "Guțu",
+      "prenume": "Eugen",
+      "grupa": "P-2411",
+      "cod_competenta": "5.3",
+      "nota": 9,
+      "data": "2026-10-22",
+      "evaluator": "Țurcanu Vasile"
+    },
+    {
+      "nume": "Guțu",
+      "prenume": "Eugen",
+      "grupa": "P-2411",
+      "cod_competenta": "1.2",
+      "nota": 7,
+      "data": "2026-11-10",
+      "evaluator": "Ceban Svetlana"
+    },
+    {
+      "nume": "Zgardan",
+      "prenume": "Olga",
+      "grupa": "P-2411",
+      "cod_competenta": "1.1",
+      "nota": 5,
+      "data": "2026-09-16",
+      "evaluator": "Ceban Svetlana"
+    },
+    {
+      "nume": "Zgardan",
+      "prenume": "Olga",
+      "grupa": "P-2411",
+      "cod_competenta": "1.1",
+      "nota": 7,
+      "data": "2026-11-19",
+      "evaluator": "Ceban Svetlana"
+    },
+    {
+      "nume": "Zgardan",
+      "prenume": "Olga",
+      "grupa": "P-2411",
+      "cod_competenta": "2.4",
+      "nota": 7,
+      "data": "2026-10-08",
+      "evaluator": "Guzun Natalia"
+    },
+    {
+      "nume": "Zgardan",
+      "prenume": "Olga",
+      "grupa": "P-2411",
+      "cod_competenta": "4.2",
+      "nota": 8,
+      "data": "2026-10-29",
+      "evaluator": "Guzun Natalia"
+    },
+    {
+      "nume": "Bodrug",
+      "prenume": "Nicolae",
+      "grupa": "P-2341",
+      "cod_competenta": "5.2",
+      "nota": 6,
+      "data": "2026-09-24",
+      "evaluator": "Țurcanu Vasile"
+    },
+    {
+      "nume": "Bodrug",
+      "prenume": "Nicolae",
+      "grupa": "P-2341",
+      "cod_competenta": "3.3",
+      "nota": 7,
+      "data": "2026-10-15",
+      "evaluator": "Ceban Svetlana"
+    },
+    {
+      "nume": "Bodrug",
+      "prenume": "Nicolae",
+      "grupa": "P-2341",
+      "cod_competenta": "2.3",
+      "nota": 5,
+      "data": "2026-11-03",
+      "evaluator": "Guzun Natalia"
+    },
+    {
+      "nume": "Bodrug",
+      "prenume": "Nicolae",
+      "grupa": "P-2341",
+      "cod_competenta": "2.3",
+      "nota": 8,
+      "data": "2026-11-24",
+      "evaluator": "Guzun Natalia"
+    },
+    {
+      "nume": "Sîrbu",
+      "prenume": "Alina",
+      "grupa": "P-2341",
+      "cod_competenta": "1.2",
+      "nota": 8,
+      "data": "2026-09-29",
+      "evaluator": "Ceban Svetlana"
+    },
+    {
+      "nume": "Sîrbu",
+      "prenume": "Alina",
+      "grupa": "P-2341",
+      "cod_competenta": "3.2",
+      "nota": 9,
+      "data": "2026-10-20",
+      "evaluator": "Țurcanu Vasile"
+    },
+    {
+      "nume": "Sîrbu",
+      "prenume": "Alina",
+      "grupa": "P-2341",
+      "cod_competenta": "5.4",
+      "nota": 8,
+      "data": "2026-11-11",
+      "evaluator": "Țurcanu Vasile"
+    },
+    {
+      "nume": "Sîrbu",
+      "prenume": "Alina",
+      "grupa": "P-2341",
+      "cod_competenta": "4.2",
+      "nota": 9,
+      "data": "2026-11-25",
+      "evaluator": "Guzun Natalia"
+    }
+  ]
+}

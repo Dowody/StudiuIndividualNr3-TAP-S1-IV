@@ -1,0 +1,334 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DigiSkills – Ghidul utilizatorului</title>
+<style>
+  :root {
+    --fundal: #ffffff;
+    --suprafata: #f5f5f7;
+    --linie: #d2d2d7;
+    --text: #1d1d1f;
+    --text-secundar: #6e6e73;
+    --accent: #2563eb;
+    --accent-fundal: #eff6ff;
+    color-scheme: light;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  body {
+    margin: 0;
+    background: var(--fundal);
+    color: var(--text);
+    font: 17px/1.55 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  a:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
+
+  .pagina {
+    display: grid;
+    grid-template-columns: 240px minmax(0, 720px);
+    gap: 64px;
+    justify-content: center;
+    padding: 56px 32px 96px;
+  }
+  .cuprins {
+    position: sticky;
+    top: 40px;
+    align-self: start;
+    font-size: 14px;
+  }
+  .cuprins img { height: 56px; display: block; margin-bottom: 32px; }
+  main { min-width: 0; }
+  .cuprins p {
+    margin: 0 0 10px;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: .04em;
+    text-transform: uppercase;
+    color: var(--text-secundar);
+  }
+  .cuprins ol { list-style: none; margin: 0; padding: 0; }
+  .cuprins li a {
+    display: block;
+    padding: 7px 10px;
+    border-radius: 8px;
+    color: var(--text);
+  }
+  .cuprins li a:hover { background: var(--suprafata); text-decoration: none; }
+
+  header { margin-bottom: 56px; }
+  h1 {
+    font-size: 44px;
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+    font-weight: 700;
+    margin: 0 0 14px;
+  }
+  .introducere { font-size: 21px; line-height: 1.45; color: var(--text-secundar); margin: 0; }
+  .versiune { margin-top: 16px; font-size: 14px; color: var(--text-secundar); }
+
+  section { padding-top: 8px; margin-bottom: 64px; scroll-margin-top: 24px; }
+  h2 {
+    font-size: 28px;
+    line-height: 1.2;
+    letter-spacing: -0.015em;
+    font-weight: 700;
+    margin: 0 0 16px;
+    padding-top: 28px;
+    border-top: 1px solid var(--linie);
+  }
+  h3 { font-size: 20px; font-weight: 600; margin: 36px 0 10px; }
+  p { margin: 0 0 14px; }
+  ul { padding-left: 22px; margin: 0 0 14px; }
+  ul li { margin-bottom: 6px; }
+
+  ol.pasi { list-style: none; counter-reset: pas; padding: 0; margin: 0 0 14px; }
+  ol.pasi li {
+    counter-increment: pas;
+    position: relative;
+    padding: 2px 0 12px 44px;
+  }
+  ol.pasi li::before {
+    content: counter(pas);
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    background: var(--accent-fundal);
+    color: var(--accent);
+    font-size: 14px;
+    font-weight: 600;
+    display: grid;
+    place-items: center;
+  }
+
+  .nota {
+    background: var(--suprafata);
+    border-radius: 14px;
+    padding: 16px 20px;
+    margin: 20px 0;
+  }
+  .nota strong { display: block; margin-bottom: 2px; }
+
+  code, pre { font-family: "SF Mono", ui-monospace, Menlo, Consolas, monospace; }
+  code { font-size: 15px; background: var(--suprafata); padding: 1px 6px; border-radius: 6px; }
+  pre {
+    background: var(--suprafata);
+    border-radius: 14px;
+    padding: 16px 20px;
+    font-size: 14px;
+    line-height: 1.5;
+    overflow-x: auto;
+    margin: 0 0 16px;
+  }
+
+  .tabel { border: 1px solid var(--linie); border-radius: 14px; overflow: hidden; margin: 16px 0; }
+  table { width: 100%; border-collapse: collapse; font-size: 16px; }
+  th, td { text-align: left; vertical-align: top; padding: 12px 16px; }
+  th {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--text-secundar);
+    background: var(--suprafata);
+  }
+  tr + tr td { border-top: 1px solid var(--linie); }
+  td:first-child { font-weight: 600; width: 34%; }
+
+  footer { color: var(--text-secundar); font-size: 14px; border-top: 1px solid var(--linie); padding-top: 24px; }
+
+  @media (max-width: 960px) {
+    .pagina { grid-template-columns: minmax(0, 1fr); gap: 32px; padding: 32px 20px 64px; }
+    .cuprins { position: static; }
+    .cuprins ol { display: flex; flex-wrap: wrap; gap: 4px; }
+    h1 { font-size: 34px; }
+    .introducere { font-size: 19px; }
+  }
+</style>
+</head>
+<body>
+<div class="pagina">
+
+<nav class="cuprins" aria-label="Cuprins">
+  <img src="../src/main/resources/com/studiulindividualnr3/Logo2.png" alt="DigiSkills">
+  <p>Cuprins</p>
+  <ol>
+    <li><a href="#scop">Despre aplicație</a></li>
+    <li><a href="#pornire">Instalare și pornire</a></li>
+    <li><a href="#interfata">Interfața</a></li>
+    <li><a href="#elevi">Elevi</a></li>
+    <li><a href="#evaluari">Evaluări și progres</a></li>
+    <li><a href="#competente">Competențe</a></li>
+    <li><a href="#import">Import și export</a></li>
+    <li><a href="#cont">Contul meu</a></li>
+    <li><a href="#probleme">Probleme frecvente</a></li>
+  </ol>
+</nav>
+
+<main>
+<header>
+  <h1>Ghidul utilizatorului</h1>
+  <p class="introducere">Tot ce trebuie să știți pentru a înregistra elevi, a le nota competențele digitale și a urmări cum progresează.</p>
+  <p class="versiune">DigiSkills 1.0 • evidența competențelor digitale</p>
+</header>
+
+<section id="scop">
+  <h2>Despre aplicație</h2>
+  <p>DigiSkills este destinată profesorilor care evaluează periodic competențele digitale ale elevilor:
+  5 capitole, 21 de competențe, note de la 1 la 10.</p>
+  <p>Aplicația păstrează toate evaluările într-o bază de date MySQL, construiește profilul curent al fiecărui elev
+  (cea mai recentă notă pe fiecare competență) și arată progresul de la prima la ultima evaluare.</p>
+</section>
+
+<section id="pornire">
+  <h2>Instalare și pornire</h2>
+  <h3>De ce aveți nevoie</h3>
+  <ul>
+    <li>JDK 21. JavaFX 21, driverul MySQL și biblioteca org.json se descarcă automat prin Maven.</li>
+    <li>Un server MySQL 8 sau MariaDB 10.4 (de exemplu din XAMPP), pornit pe <code>localhost:3306</code>,
+        cu utilizatorul <code>root</code> fără parolă. Datele de conectare se schimbă în clasa <code>BazaDeDate</code>.</li>
+  </ul>
+  <h3>Pornire</h3>
+  <ol class="pasi">
+    <li>Porniți MySQL din XAMPP.</li>
+    <li>Deschideți proiectul în IntelliJ IDEA și rulați clasa <code>DigiSkillsApplication</code>,
+        sau din terminal: <code>./mvnw clean javafx:run</code>.</li>
+    <li>În fereastra de autentificare introduceți utilizatorul și parola, apoi apăsați „Conectare”.</li>
+  </ol>
+  <div class="nota">
+    <strong>Prima pornire</strong>
+    Aplicația creează singură baza <code>digiskills</code>, tabelele, lista de capitole și competențe și contul
+    <b>admin / admin123</b>. Scriptul complet este în <code>docs/schema.sql</code>.
+  </div>
+</section>
+
+<section id="interfata">
+  <h2>Interfața</h2>
+  <p>În stânga se află meniul cu secțiunile aplicației; jos, contul conectat și butonul „Deconectare”.
+  Secțiunea aleasă se afișează în dreapta.</p>
+  <div class="tabel">
+    <table>
+      <tr><th>Secțiune</th><th>Ce găsiți aici</th></tr>
+      <tr><td>Panou principal</td><td>Totaluri, nota medie pe capitole, acțiuni rapide și ultimele evaluări.</td></tr>
+      <tr><td>Elevi</td><td>Lista elevilor, căutare după nume, filtre și butonul „Adaugă elev”.</td></tr>
+      <tr><td>Evaluări</td><td>Formularul pentru o notă nouă și istoricul tuturor evaluărilor.</td></tr>
+      <tr><td>Competențe</td><td>Capitolele și competențele, cu adăugare, redenumire și ștergere.</td></tr>
+      <tr><td>Progres</td><td>Profilul unui elev: nota medie, competențele evaluate și progresul pe capitole.</td></tr>
+      <tr><td>Import / Export</td><td>Aducerea datelor din fișiere JSON sau CSV și salvarea profilurilor în CSV.</td></tr>
+      <tr><td>Ajutor</td><td>Întrebări frecvente, acest ghid și legături utile.</td></tr>
+      <tr><td>Despre aplicație</td><td>Versiunea și tehnologiile folosite.</td></tr>
+    </table>
+  </div>
+</section>
+
+<section id="elevi">
+  <h2>Elevi</h2>
+  <h3>Adăugarea unui elev</h3>
+  <ol class="pasi">
+    <li>Deschideți Elevi și apăsați „Adaugă elev”.</li>
+    <li>Completați Nume și Prenume (doar litere, cel mult 50) și Grupa (de exemplu P-2311).</li>
+    <li>Apăsați „Salvează”. Dacă ceva lipsește sau este greșit, mesajul apare deasupra butoanelor și se actualizează pe măsură ce corectați.</li>
+  </ol>
+  <h3>Modificare și ștergere</h3>
+  <p>Pe fiecare rând al listei, iconițele din coloana Acțiuni deschid profilul, editarea sau ștergerea elevului.
+  Ștergerea cere confirmare. Un elev care are evaluări nu poate fi șters: ștergeți mai întâi evaluările lui.</p>
+  <h3>Căutare și filtre</h3>
+  <p>Scrieți o parte din nume în „Caută după nume”. Puteți restrânge lista după grupă, după domeniu și după nota minimă:
+  rămân doar elevii a căror notă curentă din domeniul ales atinge pragul. „Resetează filtrele” afișează din nou toți elevii.</p>
+</section>
+
+<section id="evaluari">
+  <h2>Evaluări și progres</h2>
+  <h3>Înregistrarea unei note</h3>
+  <ol class="pasi">
+    <li>Deschideți Evaluări.</li>
+    <li>Alegeți elevul, competența, nota (1–10), data și scrieți numele evaluatorului.</li>
+    <li>Apăsați „Salvează evaluarea”. Nota apare prima în „Istoricul evaluărilor” și rămâne salvată după repornire.</li>
+  </ol>
+  <p>Același elev poate avea o singură notă la aceeași competență în aceeași zi. Data nu poate fi în viitor.</p>
+  <h3>Profilul și progresul unui elev</h3>
+  <p>În Progres alegeți elevul din lista din stânga. Panoul arată nota medie curentă, câte competențe au fost evaluate
+  și, pe fiecare capitol, prima și ultima notă. În dreapta, „Profil curent” arată cea mai recentă notă pe fiecare competență,
+  iar „Istoric” arată toate evaluările.</p>
+  <div class="nota">
+    <strong>Exemplu</strong>
+    După importul fișierului <code>samples/note_import_corect.json</code>, Vrabie Alexandru are la competența 1.1 nota 6 (15.09.2026)
+    și nota 9 (20.11.2026). Nota curentă este 9 (cea mai recentă), iar la capitolul „Algoritmi și programare” apare progresul ↑ 3.
+  </div>
+</section>
+
+<section id="competente">
+  <h2>Competențe</h2>
+  <p>În stânga se află capitolele, fiecare cu numărul de competențe. Un clic pe un capitol afișează doar competențele lui;
+  „Toate capitolele” le afișează pe toate.</p>
+  <ul>
+    <li>„Capitol nou” și „Competență nouă”, sus în dreapta, deschid un formular scurt.</li>
+    <li>Iconița creion redenumește capitolul sau editează competența; iconița coș o șterge, după confirmare.</li>
+    <li>Codul competenței are formatul X.Y (de exemplu 1.2) și trebuie să fie unic.</li>
+    <li>Un capitol care conține competențe și o competență care are evaluări nu pot fi șterse.</li>
+  </ul>
+</section>
+
+<section id="import">
+  <h2>Import și export</h2>
+  <h3>Evaluări în lot (JSON)</h3>
+<pre>{
+  "evaluari": [
+    { "nume": "Vrabie", "prenume": "Alexandru", "grupa": "P-2311",
+      "cod_competenta": "1.1", "nota": 9, "data": "2026-11-20",
+      "evaluator": "Ceban Svetlana" }
+  ]
+}</pre>
+  <p>Fiecare rând este verificat: cod de competență existent, notă întreagă 1–10, dată în format aaaa-ll-zz și nu în viitor,
+  evaluator completat, fără duplicate. Rândurile corecte se importă, cele greșite apar în raport cu motivul.
+  Elevii care nu există sunt creați automat.</p>
+  <h3>Nomenclator (JSON)</h3>
+<pre>{ "arii": [ { "denumire": "Grafică pe calculator",
+    "competente": [ { "cod": "6.1", "denumire": "Prelucrarea imaginilor raster" } ] } ] }</pre>
+  <h3>Export profiluri (CSV)</h3>
+  <p>Fișier UTF-8 cu separator „;”, câte un rând pentru nota curentă a fiecărui elev pe fiecare competență evaluată.
+  Se deschide în Excel și se poate reimporta cu „Reimport profiluri”.</p>
+<pre>nume;prenume;grupa;arie;cod_competenta;competenta;nota;data;evaluator
+Vrabie;Alexandru;P-2311;Algoritmi și programare;1.1;Elaborarea algoritmilor ...;9;2026-11-20;Ceban Svetlana</pre>
+  <div class="nota">
+    <strong>Fișiere de test</strong>
+    <code>samples/note_import_corect.json</code> (30 de evaluări), <code>samples/note_import_cu_erori.json</code> (2 rânduri corecte și 8 cu erori diferite),
+    <code>samples/note_json_invalid.json</code>, <code>samples/capitole_import.json</code> și <code>samples/note_reimport.csv</code>.
+  </div>
+</section>
+
+<section id="cont">
+  <h2>Contul meu</h2>
+  <p>Apăsați pe contul din partea de jos a meniului lateral. Puteți schimba fotografia (PNG, JPG, GIF sau BMP, cel mult 10 MB),
+  numele afișat și parola. Pentru o parolă nouă introduceți parola curentă și noua parolă de două ori, cel puțin 6 caractere.</p>
+</section>
+
+<section id="probleme">
+  <h2>Probleme frecvente</h2>
+  <div class="tabel">
+    <table>
+      <tr><th>Situația</th><th>Ce faceți</th></tr>
+      <tr><td>„Nu se poate conecta la serverul MySQL”</td><td>Porniți MySQL din XAMPP (Manage Servers → MySQL Database → Start) și încercați din nou.</td></tr>
+      <tr><td>„MySQL a refuzat accesul”</td><td>Utilizatorul sau parola MySQL nu corespund; modificați-le în clasa <code>BazaDeDate</code>.</td></tr>
+      <tr><td>Utilizator sau parolă incorectă</td><td>Contul implicit este admin / admin123, dacă parola nu a fost schimbată din „Contul meu”.</td></tr>
+      <tr><td>Fișierul JSON nu este valid</td><td>Mesajul indică poziția erorii. Verificați virgulele, acoladele și cheia „evaluari” sau „arii”.</td></tr>
+      <tr><td>Codul competenței nu există</td><td>Adăugați competența în Competențe sau importați mai întâi nomenclatorul.</td></tr>
+      <tr><td>Nota nu este acceptată</td><td>Nota trebuie să fie un număr întreg între 1 și 10.</td></tr>
+      <tr><td>Evaluare duplicat</td><td>Există deja o notă pentru același elev, competență și dată; modificați-o pe cea existentă.</td></tr>
+      <tr><td>Elevul nu poate fi șters</td><td>Elevul are evaluări. Ștergeți-le mai întâi din Evaluări.</td></tr>
+      <tr><td>CSV-ul nu se reimportă</td><td>Prima linie trebuie să fie antetul din export, iar fiecare rând să aibă 9 coloane separate prin „;”.</td></tr>
+    </table>
+  </div>
+</section>
+
+<footer>DigiSkills 1.0 • Studiu individual nr. 3, Fișa X06</footer>
+</main>
+</div>
+</body>
+</html>

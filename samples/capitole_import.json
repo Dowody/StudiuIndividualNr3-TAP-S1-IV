@@ -1,0 +1,38 @@
+{
+  "arii": [
+    {
+      "denumire": "Grafică pe calculator",
+      "competente": [
+        {
+          "cod": "6.1",
+          "denumire": "Prelucrarea imaginilor raster"
+        },
+        {
+          "cod": "6.2",
+          "denumire": "Desenarea în grafică vectorială"
+        },
+        {
+          "cod": "6.3",
+          "denumire": "Montajul video simplu"
+        }
+      ]
+    },
+    {
+      "denumire": "Robotică și Arduino",
+      "competente": [
+        {
+          "cod": "7.1",
+          "denumire": "Montarea circuitelor electronice simple"
+        },
+        {
+          "cod": "7.2",
+          "denumire": "Programarea plăcii Arduino"
+        },
+        {
+          "cod": "7.3",
+          "denumire": "Senzori și dispozitive de execuție"
+        }
+      ]
+    }
+  ]
+}

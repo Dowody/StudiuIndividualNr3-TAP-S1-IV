@@ -1,0 +1,987 @@
+.root {
+    -color-ink: #0f172a;
+    -color-primary: #2563eb;
+    -color-primary-hover: #1d4ed8;
+    -color-primary-muted: #eff6ff;
+    -color-on-primary: #ffffff;
+    -color-secondary: #64748b;
+    -color-tertiary: #94a3b8;
+    -color-neutral-0: #ffffff;
+    -color-neutral-50: #f8fafc;
+    -color-neutral-100: #f1f5f9;
+    -color-neutral-200: #e2e8f0;
+    -color-neutral-300: #cbd5e1;
+    -color-success: #166534;
+    -color-success-bg: #f0fdf4;
+    -color-warning: #854d0e;
+    -color-warning-bg: #fefce8;
+    -color-error: #991b1b;
+    -color-error-bg: #fef2f2;
+    -text-xs: 14px;
+    -text-sm: 16px;
+    -text-base: 18px;
+    -text-lg: 22px;
+    -text-xl: 28px;
+    -text-2xl: 36px;
+    -space-1: 4px;
+    -space-2: 8px;
+    -space-3: 12px;
+    -space-4: 16px;
+    -space-6: 24px;
+    -space-8: 32px;
+    -radius: 6px;
+    -fx-font-family: "SF Pro Text", "Segoe UI", "Helvetica Neue", "Arial";
+    -fx-font-size: 16px;
+    -fx-background-color: -color-neutral-50;
+    -fx-accent: -color-primary;
+    -fx-focus-color: -color-primary;
+    -fx-faint-focus-color: transparent;
+}
+
+.label {
+    -fx-text-fill: -color-ink;
+}
+
+.icon {
+    -fx-fill: -color-secondary;
+}
+
+.meniu-lateral {
+    -fx-background-color: -color-neutral-0;
+    -fx-border-color: transparent -color-neutral-200 transparent transparent;
+    -fx-border-width: 0 1 0 0;
+    -fx-padding: 24 12 24 12;
+    -fx-pref-width: 220;
+    -fx-min-width: 220;
+}
+
+.logo {
+    -fx-padding: 0 8 16 0;
+}
+
+.buton-meniu {
+    -fx-background-color: transparent;
+    -fx-background-radius: 6;
+    -fx-padding: 8 12;
+    -fx-font-size: 16px;
+    -fx-text-fill: -color-ink;
+    -fx-cursor: hand;
+}
+
+.buton-meniu:hover {
+    -fx-background-color: -color-primary-muted;
+}
+
+.buton-meniu.activ {
+    -fx-background-color: -color-primary;
+    -fx-text-fill: -color-on-primary;
+    -fx-font-weight: 600;
+}
+
+.buton-meniu.activ .icon {
+    -fx-fill: -color-on-primary;
+}
+
+
+
+
+
+
+
+.buton-rotund {
+    -fx-background-color: transparent;
+    -fx-background-radius: 6;
+    -fx-min-width: 32;
+    -fx-min-height: 32;
+    -fx-max-width: 32;
+    -fx-max-height: 32;
+}
+
+.punct-notificare {
+    -fx-background-color: -color-error;
+    -fx-background-radius: 4;
+    -fx-min-width: 6;
+    -fx-min-height: 6;
+    -fx-max-width: 6;
+    -fx-max-height: 6;
+}
+
+.avatar {
+    -fx-background-color: -color-primary-muted;
+    -fx-background-radius: 1000;
+}
+
+.avatar .icon {
+    -fx-fill: -color-primary;
+}
+
+.zona-continut,
+.zona-continut > .viewport {
+    -fx-background-color: transparent;
+    -fx-background-insets: 0;
+    -fx-padding: 0;
+}
+
+.pagina {
+    -fx-padding: 24 32 32 24;
+}
+
+.titlu-pagina {
+    -fx-font-size: 28px;
+    -fx-font-weight: 600;
+    -fx-text-fill: -color-ink;
+}
+
+.subtitlu-pagina,
+.text-pe-fundal {
+    -fx-font-size: 16px;
+    -fx-text-fill: #1e293b;
+}
+
+.card {
+    -fx-background-color: -color-neutral-0;
+    -fx-background-radius: 16;
+    -fx-border-color: -color-neutral-200;
+    -fx-border-radius: 16;
+    -fx-padding: 16 16;
+}
+
+.titlu-card {
+    -fx-font-size: 18px;
+    -fx-font-weight: 600;
+}
+
+.subtitlu-card {
+    -fx-text-fill: -color-secondary;
+    -fx-font-size: 16px;
+}
+
+.card-statistic {
+    -fx-padding: 16 20;
+}
+
+.card-statistic-principal {
+    -fx-background-color: -color-primary;
+    -fx-border-color: -color-primary;
+}
+
+.card-statistic-principal .label {
+    -fx-text-fill: -color-on-primary;
+}
+
+.titlu-statistica {
+    -fx-font-size: 16px;
+    -fx-text-fill: -color-secondary;
+}
+
+.valoare-statistica {
+    -fx-font-size: 36px;
+    -fx-font-weight: 600;
+    -fx-text-fill: -color-primary;
+}
+
+.valoare-indicator {
+    -fx-font-size: 22px;
+    -fx-font-weight: 600;
+}
+
+.cerc-icon {
+    -fx-background-color: transparent;
+    -fx-background-radius: 6;
+    -fx-min-width: 20;
+    -fx-min-height: 20;
+    -fx-max-width: 20;
+    -fx-max-height: 20;
+}
+
+.cerc-icon .icon {
+    -fx-fill: -color-primary;
+}
+
+.card-statistic-principal .cerc-icon {
+    -fx-background-color: transparent;
+}
+
+.card-statistic-principal .cerc-icon .icon,
+.card-statistic-principal .valoare-statistica {
+    -fx-fill: -color-on-primary;
+    -fx-text-fill: -color-on-primary;
+}
+
+.actiune-rapida {
+    -fx-cursor: hand;
+    -fx-padding: 6 12;
+    -fx-background-radius: 12;
+    -fx-border-color: -color-neutral-200;
+    -fx-border-radius: 12;
+}
+
+.actiune-rapida:hover {
+    -fx-background-color: -color-primary-muted;
+    -fx-border-color: -color-primary-muted;
+}
+
+.patrat-icon {
+    -fx-background-color: -color-primary-muted;
+    -fx-background-radius: 12;
+    -fx-min-width: 40;
+    -fx-min-height: 40;
+    -fx-max-width: 40;
+    -fx-max-height: 40;
+}
+
+.patrat-icon .icon {
+    -fx-fill: -color-primary;
+}
+
+.titlu-actiune {
+    -fx-font-size: 18px;
+    -fx-font-weight: 600;
+}
+
+.cerc-sageata {
+    -fx-background-color: transparent;
+    -fx-background-radius: 6;
+    -fx-min-width: 20;
+    -fx-min-height: 20;
+    -fx-max-width: 20;
+    -fx-max-height: 20;
+}
+
+
+
+
+
+.buton-principal {
+    -fx-background-color: -color-primary;
+    -fx-text-fill: -color-neutral-0;
+    -fx-background-radius: 6;
+    -fx-padding: 8 16;
+    -fx-font-size: 16px;
+    -fx-graphic-text-gap: 8;
+    -fx-cursor: hand;
+}
+
+.buton-principal:hover,
+.buton-principal-mic:hover {
+    -fx-background-color: -color-primary-hover;
+}
+
+.buton-principal .icon,
+.buton-principal-mic .icon {
+    -fx-fill: -color-neutral-0;
+}
+
+.buton-principal-mic {
+    -fx-background-color: -color-primary;
+    -fx-text-fill: -color-neutral-0;
+    -fx-background-radius: 6;
+    -fx-padding: 0 14;
+    -fx-min-height: 36;
+    -fx-pref-height: 36;
+    -fx-max-height: 36;
+    -fx-font-size: 16px;
+    -fx-graphic-text-gap: 8;
+    -fx-cursor: hand;
+}
+
+.buton-secundar,
+.buton-secundar-mare {
+    -fx-background-color: -color-neutral-0;
+    -fx-border-color: -color-neutral-300;
+    -fx-border-radius: 6;
+    -fx-background-radius: 6;
+    -fx-padding: 8 16;
+    -fx-font-size: 16px;
+    -fx-graphic-text-gap: 8;
+    -fx-cursor: hand;
+    -fx-pref-height: 36;
+}
+
+.buton-secundar-mare {
+    -fx-pref-width: 140;
+    -fx-font-size: 16px;
+    -fx-pref-height: 36;
+}
+
+.buton-secundar:hover,
+.buton-secundar-mare:hover,
+.buton-actiune:hover {
+    -fx-background-color: -color-neutral-100;
+}
+
+.buton-actiune {
+    -fx-background-color: -color-neutral-0;
+    -fx-border-color: -color-neutral-300;
+    -fx-border-radius: 6;
+    -fx-background-radius: 6;
+    -fx-padding: 0 14;
+    -fx-min-height: 36;
+    -fx-pref-height: 36;
+    -fx-max-height: 36;
+    -fx-font-size: 16px;
+    -fx-graphic-text-gap: 8;
+    -fx-cursor: hand;
+}
+
+.buton-sterge {
+    -fx-text-fill: -color-error;
+}
+
+.buton-sterge .icon {
+    -fx-fill: -color-error;
+}
+
+.camp,
+.combo-box,
+.date-picker,
+.spinner {
+    -fx-background-color: -color-neutral-0;
+    -fx-border-color: -color-neutral-300;
+    -fx-border-radius: 6;
+    -fx-background-radius: 6;
+    -fx-pref-height: 36;
+    -fx-font-size: 16px;
+}
+
+.camp:focused,
+.combo-box:focused,
+.date-picker:focused,
+.spinner:focused {
+    -fx-border-color: -color-primary;
+}
+
+.combo-box .text-field,
+.date-picker .text-field,
+.spinner .text-field {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+    -fx-font-size: 16px;
+}
+
+.combo-box .arrow-button,
+.date-picker .arrow-button {
+    -fx-background-color: transparent;
+}
+
+.combo-box .list-cell {
+    -fx-font-size: 16px;
+    -fx-padding: 4 8;
+}
+
+.camp-cautare {
+    -fx-background-color: -color-neutral-0;
+    -fx-border-color: -color-neutral-300;
+    -fx-border-radius: 6;
+    -fx-background-radius: 6;
+    -fx-padding: 0 12;
+    -fx-alignment: center-left;
+    -fx-pref-height: 36;
+}
+
+.camp-cautare .text-field {
+    -fx-background-color: transparent;
+    -fx-font-size: 16px;
+}
+
+.eticheta-filtru {
+    -fx-font-size: 16px;
+    -fx-text-fill: -color-ink;
+}
+
+.eticheta-camp {
+    -fx-font-size: 16px;
+    -fx-font-weight: 600;
+}
+
+.asterisc {
+    -fx-text-fill: -color-error;
+    -fx-font-size: 16px;
+    -fx-font-weight: 600;
+}
+
+.text-ajutor {
+    -fx-text-fill: -color-secondary;
+    -fx-font-size: 14px;
+}
+
+.text-ajutor-mare {
+    -fx-text-fill: -color-secondary;
+    -fx-font-size: 16px;
+}
+
+.card-formular {
+    -fx-padding: 24 24;
+    -fx-pref-width: 1000;
+}
+
+.validare-ok,
+.validare-eroare {
+    -fx-background-radius: 12;
+    -fx-padding: 12 16;
+}
+
+.validare-ok {
+    -fx-background-color: -color-success-bg;
+}
+
+.validare-ok .label {
+    -fx-text-fill: -color-success;
+    -fx-font-weight: 600;
+    -fx-font-size: 16px;
+}
+
+.validare-ok .icon {
+    -fx-fill: -color-success;
+}
+
+.validare-eroare {
+    -fx-background-color: -color-error-bg;
+}
+
+.validare-eroare .label {
+    -fx-text-fill: -color-error;
+    -fx-font-size: 16px;
+}
+
+.validare-eroare .icon {
+    -fx-fill: -color-error;
+}
+
+.mesaj-succes {
+    -fx-text-fill: -color-success;
+    -fx-font-weight: 600;
+}
+
+.mesaj-eroare {
+    -fx-text-fill: -color-error;
+}
+
+.table-view {
+    -fx-background-color: -color-neutral-0;
+    -fx-border-color: -color-neutral-200;
+    -fx-border-radius: 12;
+    -fx-background-radius: 12;
+    -fx-padding: 0;
+    -fx-table-cell-border-color: transparent;
+}
+
+.table-view:focused {
+    -fx-background-insets: 0;
+}
+
+.table-view .column-header-background {
+    -fx-background-color: -color-primary-muted;
+    -fx-background-radius: 12 12 0 0;
+}
+
+.table-view .column-header,
+.table-view .filler {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent transparent -color-neutral-200 transparent;
+    -fx-pref-height: 40;
+}
+
+.table-view .column-header .label {
+    -fx-font-weight: 600;
+    -fx-font-size: 14px;
+    -fx-text-fill: -color-secondary;
+    -fx-alignment: center-left;
+    -fx-padding: 0 0 0 12;
+}
+
+.table-row-cell {
+    -fx-background-color: -color-neutral-0;
+    -fx-border-color: transparent transparent -color-neutral-200 transparent;
+    -fx-cell-size: 44;
+}
+
+.table-row-cell:hover {
+    -fx-background-color: -color-primary-muted;
+}
+
+.table-row-cell:selected {
+    -fx-background-color: -color-primary-muted;
+}
+
+.table-row-cell:empty {
+    -fx-background-color: -color-neutral-0;
+    -fx-border-color: transparent;
+}
+
+.table-cell {
+    -fx-padding: 0 12;
+    -fx-alignment: center-left;
+    -fx-font-size: 16px;
+    -fx-text-fill: -color-ink;
+}
+
+.table-row-cell:selected .table-cell {
+    -fx-text-fill: -color-ink;
+}
+
+.coloana-centru {
+    -fx-alignment: center;
+}
+
+.table-view .placeholder .label {
+    -fx-text-fill: -color-tertiary;
+    -fx-font-size: 16px;
+}
+
+.text-elev {
+    -fx-font-weight: 600;
+    -fx-font-size: 16px;
+}
+
+.insigna {
+    -fx-background-radius: 6;
+    -fx-padding: 0;
+    -fx-font-weight: normal;
+    -fx-font-size: 16px;
+}
+
+.insigna-nivel {
+    -fx-background-color: transparent;
+    -fx-text-fill: -color-ink;
+}
+
+.insigna-gol {
+    -fx-text-fill: -color-tertiary;
+}
+
+.diferenta-pozitiva {
+    -fx-text-fill: -color-success;
+    -fx-font-weight: 600;
+}
+
+.diferenta-negativa {
+    -fx-text-fill: -color-error;
+    -fx-font-weight: 600;
+}
+
+.diferenta-zero {
+    -fx-text-fill: -color-secondary;
+}
+
+.chart {
+    -fx-padding: 4 0 0 0;
+}
+
+.chart-plot-background {
+    -fx-background-color: transparent;
+}
+
+.chart-vertical-grid-lines {
+    -fx-stroke: transparent;
+}
+
+.chart-horizontal-grid-lines {
+    -fx-stroke: -color-neutral-200;
+}
+
+.chart-vertical-zero-line,
+.chart-horizontal-zero-line {
+    -fx-stroke: -color-neutral-300;
+}
+
+.chart-bar {
+    -fx-bar-fill: -color-primary;
+    -fx-background-color: -color-primary;
+    -fx-background-radius: 0;
+}
+
+.axis {
+    -fx-tick-label-fill: -color-secondary;
+    -fx-tick-label-font-size: 14px;
+}
+
+.axis-label {
+    -fx-text-fill: -color-secondary;
+}
+
+.hyperlink {
+    -fx-text-fill: -color-primary;
+    -fx-font-size: 16px;
+    -fx-border-color: transparent;
+    -fx-padding: 2 0;
+    -fx-underline: true;
+}
+
+.cod-exemplu {
+    -fx-font-family: "Menlo", "Consolas", "Monospaced";
+    -fx-font-size: 14px;
+    -fx-background-color: -color-neutral-100;
+    -fx-background-radius: 6;
+    -fx-padding: 8 12;
+    -fx-text-fill: -color-secondary;
+}
+
+.zona-raport {
+    -fx-font-family: "Menlo", "Consolas", "Monospaced";
+    -fx-font-size: 14px;
+}
+
+.zona-raport .content {
+    -fx-background-color: -color-neutral-50;
+}
+
+.fereastra-despre {
+    -fx-padding: 24 24;
+    -fx-background-color: -color-neutral-0;
+}
+
+.scroll-bar {
+    -fx-background-color: transparent;
+}
+
+.scroll-bar .thumb {
+    -fx-background-color: -color-neutral-300;
+    -fx-background-radius: 6;
+}
+
+.scroll-bar .increment-button,
+.scroll-bar .decrement-button {
+    -fx-padding: 0;
+}
+
+.scroll-bar .increment-arrow,
+.scroll-bar .decrement-arrow {
+    -fx-shape: " ";
+    -fx-padding: 0;
+}
+
+.fundal-login {
+    -fx-padding: 0;
+}
+
+.card-login {
+    -fx-padding: 32 32;
+    -fx-alignment: center-left;
+    -fx-border-color: transparent;
+    -fx-background-radius: 20;
+    -fx-effect: dropshadow(gaussian, rgba(15, 23, 42, 0.35), 40, 0, 0, 12);
+}
+
+.umbra-aplicatie {
+    -fx-background-color: rgba(248, 250, 252, 0.62);
+}
+
+.umbra-login {
+    -fx-background-color: rgba(15, 23, 42, 0.30);
+}
+
+.card-login .titlu-pagina {
+    -fx-font-size: 28px;
+}
+
+.nume-utilizator {
+    -fx-font-size: 16px;
+    -fx-font-weight: 600;
+    -fx-text-fill: -color-secondary;
+}
+
+.cont-utilizator {
+    -fx-padding: 12 12 12 12;
+    -fx-border-color: -color-neutral-200 transparent transparent transparent;
+    -fx-border-width: 1 0 0 0;
+    -fx-background-radius: 6;
+    -fx-cursor: hand;
+}
+
+.cont-utilizator:hover {
+    -fx-background-color: -color-primary-muted;
+}
+
+.cont-utilizator .nume-utilizator {
+    -fx-text-fill: -color-ink;
+}
+
+.eticheta-arie {
+    -fx-font-size: 16px;
+    -fx-text-fill: -color-ink;
+}
+
+.valoare-arie {
+    -fx-font-size: 16px;
+    -fx-font-weight: 600;
+    -fx-text-fill: -color-primary;
+}
+
+.bara-fundal {
+    -fx-background-color: -color-neutral-100;
+    -fx-background-radius: 6;
+    -fx-min-height: 12;
+    -fx-pref-height: 12;
+    -fx-max-height: 12;
+}
+
+.bara-umplere {
+    -fx-background-color: -color-primary;
+    -fx-background-radius: 6;
+    -fx-min-height: 12;
+    -fx-pref-height: 12;
+    -fx-max-height: 12;
+}
+
+.buton-tabel {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+    -fx-padding: 0;
+    -fx-min-width: 26;
+    -fx-min-height: 26;
+    -fx-max-width: 26;
+    -fx-max-height: 26;
+    -fx-cursor: hand;
+    -fx-opacity: 0.55;
+}
+
+.buton-tabel:hover {
+    -fx-opacity: 1;
+}
+
+.bara-paginare {
+    -fx-padding: 4 4 0 4;
+}
+
+.text-paginare {
+    -fx-font-size: 14px;
+    -fx-text-fill: -color-secondary;
+}
+
+.legatura-pagina {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+    -fx-padding: 4 8;
+    -fx-font-size: 14px;
+    -fx-text-fill: -color-primary;
+    -fx-cursor: hand;
+}
+
+.legatura-pagina:hover {
+    -fx-underline: true;
+}
+
+.legatura-pagina:disabled {
+    -fx-text-fill: -color-tertiary;
+    -fx-opacity: 1;
+}
+
+.numar-pagina {
+    -fx-background-color: transparent;
+    -fx-background-radius: 6;
+    -fx-border-color: transparent;
+    -fx-padding: 0;
+    -fx-min-width: 30;
+    -fx-min-height: 30;
+    -fx-font-size: 14px;
+    -fx-text-fill: -color-secondary;
+    -fx-cursor: hand;
+}
+
+.numar-pagina:hover {
+    -fx-text-fill: -color-ink;
+    -fx-background-color: -color-neutral-100;
+}
+
+.numar-pagina-activ,
+.numar-pagina-activ:hover {
+    -fx-background-color: transparent;
+    -fx-text-fill: -color-primary;
+    -fx-font-weight: 700;
+}
+
+.hyperlink.legatura-simpla,
+.hyperlink.legatura-simpla:hover,
+.hyperlink.legatura-simpla:visited {
+    -fx-underline: false;
+    -fx-text-fill: -color-primary;
+}
+
+.hyperlink.legatura-simpla:hover {
+    -fx-text-fill: -color-primary-hover;
+}
+
+.table-view .table-row-cell,
+.table-view .table-row-cell:selected,
+.table-view:focused .table-row-cell:selected,
+.table-view .table-row-cell:focused,
+.table-view:focused .table-row-cell:focused {
+    -fx-table-cell-border-color: transparent;
+    -fx-background-insets: 0;
+}
+
+.table-view .table-cell,
+.table-view .table-cell:focused,
+.table-view .table-cell:selected,
+.table-view:focused .table-row-cell:selected .table-cell {
+    -fx-border-color: transparent;
+    -fx-background-color: transparent;
+    -fx-background-insets: 0;
+}
+
+.comutator {
+    -fx-background-color: -color-neutral-100;
+    -fx-background-radius: 8;
+    -fx-padding: 3;
+    -fx-spacing: 2;
+}
+
+.segment {
+    -fx-background-color: transparent;
+    -fx-background-radius: 6;
+    -fx-border-color: transparent;
+    -fx-padding: 6 14;
+    -fx-font-size: 14px;
+    -fx-text-fill: -color-secondary;
+    -fx-cursor: hand;
+}
+
+.segment:hover {
+    -fx-text-fill: -color-ink;
+}
+
+.segment-activ,
+.segment-activ:hover {
+    -fx-background-color: -color-neutral-0;
+    -fx-text-fill: -color-ink;
+    -fx-font-weight: 600;
+}
+
+.rand-capitol {
+    -fx-padding: 10 12;
+    -fx-background-radius: 10;
+    -fx-cursor: hand;
+}
+
+.rand-capitol:hover {
+    -fx-background-color: -color-neutral-100;
+}
+
+.rand-capitol-activ,
+.rand-capitol-activ:hover {
+    -fx-background-color: -color-primary-muted;
+}
+
+.nume-capitol {
+    -fx-font-size: 15px;
+    -fx-text-fill: -color-ink;
+}
+
+.rand-capitol-activ .nume-capitol {
+    -fx-text-fill: -color-primary;
+    -fx-font-weight: 600;
+}
+
+.numar-capitol {
+    -fx-font-size: 14px;
+    -fx-text-fill: -color-secondary;
+    -fx-alignment: center-right;
+}
+
+.panou-profil {
+    -fx-padding: 22 22;
+}
+
+.cerc-initiale {
+    -fx-background-color: -color-primary-muted;
+    -fx-background-radius: 1000;
+    -fx-min-width: 84;
+    -fx-min-height: 84;
+    -fx-max-width: 84;
+    -fx-max-height: 84;
+}
+
+.initiale-elev {
+    -fx-font-size: 30px;
+    -fx-font-weight: 600;
+    -fx-text-fill: -color-primary;
+}
+
+.nume-profil {
+    -fx-font-size: 22px;
+    -fx-font-weight: 600;
+    -fx-text-fill: -color-ink;
+    -fx-text-alignment: center;
+}
+
+.grupa-profil {
+    -fx-font-size: 15px;
+    -fx-text-fill: -color-secondary;
+}
+
+.nota-profil {
+    -fx-font-size: 34px;
+    -fx-font-weight: 600;
+    -fx-text-fill: -color-primary;
+}
+
+.valoare-profil {
+    -fx-font-size: 34px;
+    -fx-font-weight: 600;
+    -fx-text-fill: -color-ink;
+}
+
+.note-capitol {
+    -fx-font-size: 15px;
+    -fx-text-fill: -color-secondary;
+}
+
+.capitol-gol {
+    -fx-text-fill: -color-tertiary;
+}
+
+.titlu-sectiune {
+    -fx-font-size: 13px;
+    -fx-font-weight: 600;
+    -fx-text-fill: -color-tertiary;
+    -fx-padding: 10 0 2 0;
+}
+
+.rand-operatie {
+    -fx-padding: 12 0;
+}
+
+.banner-ghid {
+    -fx-padding: 20 24;
+}
+
+.eticheta-versiune {
+    -fx-background-color: -color-primary-muted;
+    -fx-background-radius: 1000;
+    -fx-padding: 4 12;
+    -fx-font-size: 13px;
+    -fx-font-weight: 600;
+    -fx-text-fill: -color-primary;
+}
+
+.nota-capitol {
+    -fx-font-size: 16px;
+    -fx-font-weight: 600;
+    -fx-text-fill: -color-ink;
+}
+
+.schimbare-nota {
+    -fx-font-size: 13px;
+}
+
+.text-neevaluat {
+    -fx-font-size: 13px;
+    -fx-text-fill: -color-tertiary;
+}
+
+.bara-fundal-mica {
+    -fx-background-color: -color-neutral-100;
+    -fx-background-radius: 3;
+    -fx-min-height: 6;
+    -fx-pref-height: 6;
+    -fx-max-height: 6;
+}
+
+.bara-umplere-mica {
+    -fx-background-color: -color-primary;
+    -fx-background-radius: 3;
+    -fx-min-height: 6;
+    -fx-pref-height: 6;
+    -fx-max-height: 6;
+}
